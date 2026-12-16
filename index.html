@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prakhar Pragya Dental Clinic | Best Orthodontist &amp; Dental Care in Lakhisarai</title>
+  <meta name="description" content="Prakhar Pragya Dental Clinic, Lakhisarai - Led by Dr. Rahul Kumar (MDS Orthodontics) &amp; Dr. Prerna Soni (MDS Oral Medicine &amp; Radiology). Braces, Aligners, Painless RCT, Implants &amp; Family Dental Care." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #0b6e8a;
+      --primary-dark: #074e63;
+      --primary-light: #e6f4f8;
+      --accent: #0d9488;
+      --whatsapp: #16a34a;
+      --whatsapp-dark: #15803d;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --border: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px rgba(11, 110, 138, 0.10);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 18px; }
+
+    /* Top Bar */
+    .topbar { background: var(--primary-dark); color: #ffffff; font-size: 0.85rem; padding: 8px 0; }
+    .topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .topbar-left { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .lang-toggle {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .lang-toggle:hover { background: #ffffff; color: var(--primary-dark); }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-inner { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; gap: 12px; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand-icon {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(11, 110, 138, 0.25);
+    }
+    .brand-text h1 { font-size: 1.15rem; font-weight: 800; color: var(--primary-dark); line-height: 1.2; }
+    .brand-text span { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
+    .nav-links { display: flex; align-items: center; gap: 22px; }
+    .nav-links a { font-size: 0.92rem; font-weight: 600; color: var(--text-main); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--primary); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 0.95rem;
+      cursor: pointer; border: none;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--primary); color: #ffffff; box-shadow: 0 6px 16px rgba(11, 110, 138, 0.25); }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-whatsapp { background: var(--whatsapp); color: #ffffff; box-shadow: 0 6px 16px rgba(22, 163, 74, 0.25); }
+    .btn-whatsapp:hover { background: var(--whatsapp-dark); }
+    .btn-outline { background: #ffffff; color: var(--primary-dark); border: 1.5px solid var(--primary); }
+    .btn-outline:hover { background: var(--primary-light); }
+
+    /* Hero */
+    .hero { background: radial-gradient(circle at top right, #dff2f7 0%, #f8fafc 60%); padding: 44px 0 54px; border-bottom: 1px solid var(--border); }
+    .hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
+    .badge-pill {
+      display: inline-flex; align-items: center; gap: 8px; background: #ffffff;
+      border: 1px solid #bae6fd; color: var(--primary-dark); padding: 6px 14px;
+      border-radius: 999px; font-size: 0.84rem; font-weight: 700; margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero h2 { font-size: clamp(1.85rem, 4vw, 2.75rem); font-weight: 800; color: var(--text-main); line-height: 1.2; margin-bottom: 16px; }
+    .hero h2 span { color: var(--primary); }
+    .hero p { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 24px; max-width: 580px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .trust-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 540px; }
+    .trust-item { background: #ffffff; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border); }
+    .trust-item strong { display: block; font-size: 1.15rem; color: var(--primary-dark); font-weight: 800; }
+    .trust-item span { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; }
+
+    .hero-card { background: #ffffff; border-radius: 20px; padding: 24px; border: 1px solid var(--border); box-shadow: var(--shadow-md); }
+    .hero-card-header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .rating-box { display: flex; align-items: center; gap: 6px; background: #fef3c7; color: #92400e; padding: 5px 12px; border-radius: 999px; font-weight: 800; font-size: 0.85rem; }
+    .info-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-bottom: 20px; }
+    .info-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.92rem; color: var(--text-main); }
+    .info-dot {
+      width: 24px; height: 24px; border-radius: 8px; background: var(--primary-light);
+      color: var(--primary); display: flex; align-items: center; justify-content: center;
+      font-weight: 800; flex-shrink: 0; margin-top: 2px;
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 36px; }
+    .section-tag {
+      display: inline-block; color: var(--primary); background: var(--primary-light);
+      font-weight: 700; font-size: 0.82rem; padding: 5px 14px; border-radius: 999px;
+      margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .section-head h3 { font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 800; color: var(--text-main); margin-bottom: 10px; }
+    .section-head p { color: var(--text-muted); font-size: 0.98rem; }
+
+    /* Doctors */
+    .doctors-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .doctor-card {
+      background: var(--bg-card); border-radius: var(--radius); padding: 26px;
+      border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .doctor-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .doc-top { display: flex; align-items: center; gap: 16px; margin-bottom: 16px; }
+    .doc-avatar {
+      width: 64px; height: 64px; border-radius: 16px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #ffffff; display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; font-weight: 800; flex-shrink: 0;
+    }
+    .doc-avatar.female { background: linear-gradient(135deg, #0d9488, #0284c7); }
+    .doc-top h4 { font-size: 1.25rem; font-weight: 800; color: var(--text-main); }
+    .doc-degree { color: var(--primary); font-weight: 700; font-size: 0.92rem; }
+    .doc-sub { font-size: 0.82rem; color: var(--text-muted); font-weight: 600; margin-top: 2px; }
+    .doc-bio { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 18px; }
+    .doc-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .doc-tags span { background: var(--bg-page); border: 1px solid var(--border); padding: 4px 10px; border-radius: 8px; font-size: 0.8rem; font-weight: 600; color: var(--text-main); }
+
+    /* Services */
+    .services-bg { background: #ffffff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .service-card {
+      background: var(--bg-page); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 20px; cursor: pointer; transition: all 0.2s ease;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .service-card:hover { background: #ffffff; border-color: var(--primary); box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .service-icon {
+      width: 44px; height: 44px; border-radius: 12px; background: var(--primary-light);
+      color: var(--primary); display: flex; align-items: center; justify-content: center;
+      font-size: 1.35rem; margin-bottom: 14px;
+    }
+    .service-card h4 { font-size: 1.05rem; font-weight: 800; margin-bottom: 8px; color: var(--text-main); }
+    .service-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 14px; }
+    .service-link { font-size: 0.85rem; font-weight: 700; color: var(--primary); }
+
+    /* Booking & Location */
+    .booking-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 28px; align-items: start; }
+    .form-card, .location-card { background: #ffffff; border-radius: 20px; padding: 28px; border: 1px solid var(--border); box-shadow: var(--shadow-sm); }
+    .form-card h3, .location-card h3 { font-size: 1.35rem; font-weight: 800; margin-bottom: 6px; }
+    .form-sub { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px; }
+    .form-group { margin-bottom: 15px; }
+    .form-group label { display: block; font-size: 0.88rem; font-weight: 700; margin-bottom: 6px; color: var(--text-main); }
+    .form-control {
+      width: 100%; padding: 12px 14px; border: 1.5px solid var(--border); border-radius: 12px;
+      font-family: inherit; font-size: 0.95rem; color: var(--text-main); background: var(--bg-page);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .form-control:focus { outline: none; border-color: var(--primary); background: #ffffff; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .loc-block { background: var(--bg-page); border: 1px solid var(--border); border-radius: 14px; padding: 16px; margin-bottom: 16px; }
+    .loc-block strong { display: block; font-size: 0.92rem; color: var(--primary-dark); margin-bottom: 4px; }
+    .loc-block p { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* Footer & Mobile Bar */
+    footer { background: #0f172a; color: #cbd5e1; padding: 36px 0 84px; font-size: 0.9rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-inner h4 { color: #ffffff; font-size: 1.1rem; margin-bottom: 4px; }
+    .mobile-bar {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0;
+      background: #ffffff; border-top: 1px solid var(--border); padding: 10px 14px;
+      gap: 10px; z-index: 200; box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+    }
+    .mobile-bar a {
+      flex: 1; padding: 11px 12px; border-radius: 10px; font-weight: 700; font-size: 0.92rem;
+      text-align: center; display: flex; align-items: center; justify-content: center; gap: 6px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .doctors-grid, .booking-grid { grid-template-columns: 1fr; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 560px) {
+      .services-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .mobile-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span data-en="📍 Naya Bazar, Bazar Samiti, Lakhisarai" data-hi="📍 नया बाजार, बाजार समिति, लखीसराय">📍 Naya Bazar, Bazar Samiti, Lakhisarai</span>
+        <span>📞 +91 7891904778</span>
+      </div>
+      <button class="lang-toggle" id="langBtn" onclick="toggleLanguage()">हिंदी में देखें</button>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c-2.5 0-4.5 1.3-5.8 3.2C4.9 8.1 5 10.6 5.6 13c.7 2.8 1.5 7 3.4 7 1.4 0 1.8-3.2 3-3.2s1.6 3.2 3 3.2c1.9 0 2.7-4.2 3.4-7 .6-2.4.7-4.9-.6-6.8C16.5 4.3 14.5 3 12 3z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Prakhar Pragya Dental Clinic</h1>
+          <span data-en="Advanced Orthodontic &amp; Family Dental Care • Lakhisarai" data-hi="एडवांस ऑर्थोडॉन्टिक एवं फैमिली डेंटल केयर • लखीसराय">Advanced Orthodontic &amp; Family Dental Care • Lakhisarai</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#doctors" data-en="Specialists" data-hi="विशेषज्ञ डॉक्टर">Specialists</a>
+        <a href="#treatments" data-en="Treatments" data-hi="इलाज एवं सेवाएं">Treatments</a>
+        <a href="#appointment" data-en="Book Appointment" data-hi="अपॉइंटमेंट बुक करें">Book Appointment</a>
+        <a href="#location" data-en="Location" data-hi="पता">Location</a>
+      </nav>
+      <a href="#appointment" class="btn btn-primary" data-en="Book Visit" data-hi="बुकिंग करें">Book Visit</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge-pill"><span>⭐ 5.0 Google Rating (174+ Patient Reviews)</span></div>
+        <h2 data-en="Healthy, Confident Smiles with <span>MDS Specialists</span> in Lakhisarai" data-hi="लखीसराय में <span>MDS विशेषज्ञ डॉक्टरों</span> द्वारा आधुनिक और दर्द-रहित दंत चिकित्सा">
+          Healthy, Confident Smiles with <span>MDS Specialists</span> in Lakhisarai
+        </h2>
+        <p data-en="Comprehensive orthodontic braces, clear aligners, painless single-sitting RCT, dental implants, and digital oral diagnosis under one roof at Prakhar Pragya Dental Clinic." data-hi="प्रखर प्रज्ञा डेंटल क्लिनिक में टेढ़े-मेढ़े दांतों के ब्रेसेस, क्लियर एलाइनर्स, दर्द-रहित रूट कैनाल (RCT), डेंटल इम्प्लांट और डिजिटल एक्स-रे की संपूर्ण सुविधा उपलब्ध है।">
+          Comprehensive orthodontic braces, clear aligners, painless single-sitting RCT, dental implants, and digital oral diagnosis under one roof at Prakhar Pragya Dental Clinic.
+        </p>
+        <div class="hero-actions">
+          <a href="#appointment" class="btn btn-whatsapp" data-en="💬 Book on WhatsApp" data-hi="💬 व्हाट्सएप पर अपॉइंटमेंट लें">💬 Book on WhatsApp</a>
+          <a href="tel:+917891904778" class="btn btn-outline" data-en="📞 Call: 7891904778" data-hi="📞 कॉल करें: 7891904778">📞 Call: 7891904778</a>
+        </div>
+        <div class="trust-strip">
+          <div class="trust-item"><strong>2 MDS</strong><span data-en="Specialist Doctors" data-hi="विशेषज्ञ डॉक्टर">Specialist Doctors</span></div>
+          <div class="trust-item"><strong>5.0 ★</strong><span data-en="174+ Happy Reviews" data-hi="174+ संतुष्ट मरीज">174+ Happy Reviews</span></div>
+          <div class="trust-item"><strong>100%</strong><span data-en="Sterilized Setup" data-hi="हाइजीनिक उपकरण">Sterilized Setup</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <div><strong style="font-size: 1.05rem; color: var(--primary-dark);" data-en="Clinic Quick Info" data-hi="क्लिनिक की जानकारी">Clinic Quick Info</strong></div>
+          <div class="rating-box">★ 5.0 (174)</div>
+        </div>
+        <ul class="info-list">
+          <li>
+            <span class="info-dot">1</span>
+            <div>
+              <strong>Dr. Rahul Kumar</strong> — MDS (Orthodontics)<br />
+              <span style="font-size: 0.82rem; color: var(--text-muted);" data-en="Braces, Aligners &amp; Smile Correction" data-hi="ब्रेसेस, एलाइनर्स एवं मुस्कान सुधार विशेषज्ञ">Braces, Aligners &amp; Smile Correction</span>
+            </div>
+          </li>
+          <li>
+            <span class="info-dot">2</span>
+            <div>
+              <strong>Dr. Prerna Soni</strong> — MDS (Oral Medicine &amp; Radiology)<br />
+              <span style="font-size: 0.82rem; color: var(--text-muted);" data-en="Oral Diagnosis, Digital X-Ray &amp; Painless Care" data-hi="मुंह के रोगों की जांच, डिजिटल एक्स-रे एवं दर्द-रहित इलाज">Oral Diagnosis, Digital X-Ray &amp; Painless Care</span>
+            </div>
+          </li>
+          <li>
+            <span class="info-dot">📍</span>
+            <div data-en="Mishra Market, Near HDFC Bank, Opposite Soniya Pokhar, Naya Bazar, Bazar Samiti, Lakhisarai - 811311" data-hi="मिश्रा मार्केट, HDFC बैंक के पास, सोनिया पोखर के सामने, नया बाजार, बाजार समिति, लखीसराय - 811311">
+              Mishra Market, Near HDFC Bank, Opposite Soniya Pokhar, Naya Bazar, Bazar Samiti, Lakhisarai - 811311
+            </div>
+          </li>
+        </ul>
+        <a href="https://maps.google.com/?q=Prakhar+Pragya+Dental+Clinic+Naya+Bazar+Lakhisarai+Bihar+811311" target="_blank" rel="noopener" class="btn btn-primary" style="width: 100%;" data-en="🗺️ Open Google Maps Direction" data-hi="🗺️ गूगल मैप पर रास्ता देखें">🗺️ Open Google Maps Direction</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="doctors">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag" data-en="Our Specialists" data-hi="हमारे विशेषज्ञ">Our Specialists</span>
+        <h3 data-en="Meet Your Treating Doctors" data-hi="अनुभवी एवं विशेषज्ञ दंत चिकित्सक">Meet Your Treating Doctors</h3>
+        <p data-en="Dedicated postgraduate dental specialists committed to accurate diagnosis, ethical treatment, and gentle patient care." data-hi="सटीक जांच, आधुनिक तकनीक और बिना दर्द के बेहतर इलाज के लिए समर्पित विशेषज्ञ डॉक्टर।">
+          Dedicated postgraduate dental specialists committed to accurate diagnosis, ethical treatment, and gentle patient care.
+        </p>
+      </div>
+
+      <div class="doctors-grid">
+        <div class="doctor-card">
+          <div>
+            <div class="doc-top">
+              <div class="doc-avatar">RK</div>
+              <div>
+                <h4>Dr. Rahul Kumar</h4>
+                <div class="doc-degree" data-en="MDS (Orthodontics &amp; Dentofacial Orthopedics)" data-hi="MDS (ऑर्थोडॉन्टिक्स एवं डेंटोफेशियल ऑर्थोपेडिक्स)">MDS (Orthodontics &amp; Dentofacial Orthopedics)</div>
+                <div class="doc-sub" data-en="Ex-Resident, Patna Dental College • Specialist Orthodontist" data-hi="पूर्व रेजिडेंट, पटना डेंटल कॉलेज • ऑर्थोडॉन्टिस्ट विशेषज्ञ">Ex-Resident, Patna Dental College • Specialist Orthodontist</div>
+              </div>
+            </div>
+            <p class="doc-bio" data-en="Specialist in correcting crooked, crowded, or forwardly placed teeth using modern metal braces, ceramic braces, self-ligating systems, and invisible clear aligners for children, teens, and adults." data-hi="बच्चों, युवाओं और बड़ों के टेढ़े-मेढ़े, बाहर निकले या गैप वाले दांतों को आधुनिक मेटल ब्रेसेस, सिरेमिक ब्रेसेस और इनविजिबल क्लियर एलाइनर्स से सीधा करने के विशेषज्ञ।">
+              Specialist in correcting crooked, crowded, or forwardly placed teeth using modern metal braces, ceramic braces, self-ligating systems, and invisible clear aligners for children, teens, and adults.
+            </p>
+            <div class="doc-tags">
+              <span>Metal &amp; Ceramic Braces</span>
+              <span>Clear Aligners</span>
+              <span>Jaw Growth Correction</span>
+              <span>Smile Designing</span>
+            </div>
+          </div>
+          <button class="btn btn-primary" onclick="selectDoctor('Dr. Rahul Kumar (MDS Orthodontics)')" data-en="Book with Dr. Rahul Kumar" data-hi="डॉ. राहुल कुमार से अपॉइंटमेंट लें">Book with Dr. Rahul Kumar</button>
+        </div>
+
+        <div class="doctor-card">
+          <div>
+            <div class="doc-top">
+              <div class="doc-avatar female">PS</div>
+              <div>
+                <h4>Dr. Prerna Soni</h4>
+                <div class="doc-degree" data-en="MDS (Oral Medicine &amp; Radiology)" data-hi="MDS (ओरल मेडिसिन एवं रेडियोलॉजी)">MDS (Oral Medicine &amp; Radiology)</div>
+                <div class="doc-sub" data-en="Oral Physician, Radiologist &amp; Family Dental Specialist" data-hi="ओरल फिजिशियन, रेडियोलॉजिस्ट एवं फैमिली डेंटल विशेषज्ञ">Oral Physician, Radiologist &amp; Family Dental Specialist</div>
+              </div>
+            </div>
+            <p class="doc-bio" data-en="Expert in digital dental radiology, accurate diagnosis of mouth ulcers, jaw joint (TMJ) pain, restricted mouth opening (OSMF), painless root canal therapy, and restorative family dentistry." data-hi="डिजिटल डेंटल एक्स-रे, मुंह के छालों, जबड़े के दर्द, मुंह कम खुलने (OSMF) की सटीक जांच तथा दर्द-रहित रूट कैनाल और पारिवारिक दंत चिकित्सा की विशेषज्ञ।">
+              Expert in digital dental radiology, accurate diagnosis of mouth ulcers, jaw joint (TMJ) pain, restricted mouth opening (OSMF), painless root canal therapy, and restorative family dentistry.
+            </p>
+            <div class="doc-tags">
+              <span>Oral Ulcers &amp; OSMF</span>
+              <span>Digital Dental X-Ray</span>
+              <span>Painless RCT</span>
+              <span>TMJ &amp; Jaw Pain</span>
+            </div>
+          </div>
+          <button class="btn btn-outline" onclick="selectDoctor('Dr. Prerna Soni (MDS Oral Medicine & Radiology)')" data-en="Book with Dr. Prerna Soni" data-hi="डॉ. प्रेरणा सोनी से अपॉइंटमेंट लें">Book with Dr. Prerna Soni</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="treatments" class="services-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag" data-en="Dental Treatments" data-hi="दंत चिकित्सा सेवाएं">Dental Treatments</span>
+        <h3 data-en="Complete Dental Solutions Under One Roof" data-hi="एक ही छत के नीचे संपूर्ण दंत इलाज">Complete Dental Solutions Under One Roof</h3>
+        <p data-en="Tap any treatment card below to quickly select it in the appointment form." data-hi="अपॉइंटमेंट फॉर्म में चुनने के लिए नीचे किसी भी इलाज पर टैप करें।">
+          Tap any treatment card below to quickly select it in the appointment form.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card" onclick="selectTreatment('Braces & Clear Aligners')">
+          <div>
+            <div class="service-icon">😁</div>
+            <h4 data-en="Braces &amp; Clear Aligners" data-hi="ब्रेसेस एवं क्लियर एलाइनर्स">Braces &amp; Clear Aligners</h4>
+            <p data-en="Straighten crooked teeth and close gaps safely with modern orthodontic brackets or invisible aligners." data-hi="टेढ़े-मेढ़े दांतों और दांतों के बीच के गैप को आधुनिक ब्रेसेस या पारदर्शी एलाइनर्स से सीधा करें।">Straighten crooked teeth and close gaps safely with modern orthodontic brackets or invisible aligners.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Painless Root Canal (RCT)')">
+          <div>
+            <div class="service-icon">🦷</div>
+            <h4 data-en="Painless Root Canal (RCT)" data-hi="दर्द-रहित रूट कैनाल (RCT)">Painless Root Canal (RCT)</h4>
+            <p data-en="Save infected or aching natural teeth comfortably using rotary endodontics and local anesthesia." data-hi="सड़े हुए या दर्द कर रहे असली दांत को बिना निकालें आधुनिक तकनीक से सुरक्षित बचाएं।">Save infected or aching natural teeth comfortably using rotary endodontics and local anesthesia.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Dental Implants')">
+          <div>
+            <div class="service-icon">🔩</div>
+            <h4 data-en="Dental Implants" data-hi="डेंटल इम्प्लांट (फिक्स दांत)">Dental Implants</h4>
+            <p data-en="Permanent, natural-looking fixed replacement for missing teeth that restores full chewing strength." data-hi="निकले हुए दांतों की जगह मजबूत और प्राकृतिक दिखने वाले स्थायी फिक्स दांत लगवाएं।">Permanent, natural-looking fixed replacement for missing teeth that restores full chewing strength.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Crowns & Bridges (Zirconia/Ceramic)')">
+          <div>
+            <div class="service-icon">👑</div>
+            <h4 data-en="Zirconia Crowns &amp; Bridges" data-hi="जिरकोनिया कैप एवं ब्रिज">Zirconia Crowns &amp; Bridges</h4>
+            <p data-en="High-strength tooth-colored caps and bridges with precision fit and natural shade matching." data-hi="मजबूत और दांतों के रंग से हूबहू मेल खाने वाले जिरकोनिया व सिरेमिक कैप।">High-strength tooth-colored caps and bridges with precision fit and natural shade matching.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Oral Ulcers, OSMF & Digital X-Ray')">
+          <div>
+            <div class="service-icon">🔬</div>
+            <h4 data-en="Oral Ulcer &amp; Digital X-Ray" data-hi="मुंह के छाले व डिजिटल एक्स-रे">Oral Ulcer &amp; Digital X-Ray</h4>
+            <p data-en="Specialized diagnosis for non-healing mouth ulcers, burning sensation, OSMF, and low-radiation RVG X-rays." data-hi="मुंह के छालों, जलन, मुंह कम खुलने की समस्या और कम रेडिएशन वाले डिजिटल एक्स-रे की जांच।">Specialized diagnosis for non-healing mouth ulcers, burning sensation, OSMF, and low-radiation RVG X-rays.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Teeth Cleaning & Gum Care')">
+          <div>
+            <div class="service-icon">✨</div>
+            <h4 data-en="Teeth Cleaning &amp; Polishing" data-hi="दांतों की सफाई व मसूड़ों का इलाज">Teeth Cleaning &amp; Polishing</h4>
+            <p data-en="Ultrasonic scaling to remove tartar, stains, bad breath, and bleeding gums gently." data-hi="अल्ट्रासोनिक स्केलिंग द्वारा दांतों का पीलापन, पायरिया, बदबू और मसूड़ों से खून आना ठीक करें।">Ultrasonic scaling to remove tartar, stains, bad breath, and bleeding gums gently.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Painless Tooth & Wisdom Tooth Extraction')">
+          <div>
+            <div class="service-icon">🩺</div>
+            <h4 data-en="Wisdom Tooth &amp; Extraction" data-hi="अक्ल दाढ़ एवं दर्द-रहित दांत निकालना">Wisdom Tooth &amp; Extraction</h4>
+            <p data-en="Safe, gentle extraction of severely damaged teeth and impacted wisdom teeth with quick recovery." data-hi="खराब हो चुके दांत या फंसी हुई अक्ल दाढ़ को सुरक्षित और दर्द-रहित तरीके से निकालना।">Safe, gentle extraction of severely damaged teeth and impacted wisdom teeth with quick recovery.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+
+        <div class="service-card" onclick="selectTreatment('Kids Dental Care')">
+          <div>
+            <div class="service-icon">🧒</div>
+            <h4 data-en="Kids Dental Care" data-hi="बच्चों की दंत चिकित्सा">Kids Dental Care</h4>
+            <p data-en="Child-friendly cavity fillings, fluoride protection, habit-breaking appliances, and early orthodontic checks." data-hi="बच्चों के दांतों की सड़न, फ्लोराइड सुरक्षा और शुरुआती दांतों के विकास की विशेष देखभाल।">Child-friendly cavity fillings, fluoride protection, habit-breaking appliances, and early orthodontic checks.</p>
+          </div>
+          <span class="service-link" data-en="Select Treatment →" data-hi="चुनें →">Select Treatment →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="appointment">
+    <div class="container booking-grid">
+      <div class="form-card">
+        <h3 data-en="Book Your Appointment" data-hi="अपॉइंटमेंट बुक करें">Book Your Appointment</h3>
+        <p class="form-sub" data-en="Fill your details below to send an instant appointment request on WhatsApp." data-hi="नीचे जानकारी भरें और सीधे व्हाट्सएप पर अपना अपॉइंटमेंट भेजें।">
+          Fill your details below to send an instant appointment request on WhatsApp.
+        </p>
+
+        <form onsubmit="sendWhatsAppBooking(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="patientName" data-en="Patient Name *" data-hi="मरीज का नाम *">Patient Name *</label>
+              <input type="text" id="patientName" class="form-control" required placeholder="Enter full name" />
+            </div>
+            <div class="form-group">
+              <label for="patientPhone" data-en="Mobile Number *" data-hi="मोबाइल नंबर *">Mobile Number *</label>
+              <input type="tel" id="patientPhone" class="form-control" required placeholder="10-digit mobile number" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="doctorSelect" data-en="Preferred Specialist" data-hi="डॉक्टर चुनें">Preferred Specialist</label>
+              <select id="doctorSelect" class="form-control">
+                <option value="Any Available Specialist">Any Available Specialist</option>
+                <option value="Dr. Rahul Kumar (MDS Orthodontics)">Dr. Rahul Kumar (MDS Orthodontics)</option>
+                <option value="Dr. Prerna Soni (MDS Oral Medicine & Radiology)">Dr. Prerna Soni (MDS Oral Medicine &amp; Radiology)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="visitDate" data-en="Preferred Date" data-hi="पसंदीदा तारीख">Preferred Date</label>
+              <input type="date" id="visitDate" class="form-control" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="treatmentSelect" data-en="Treatment / Dental Problem" data-hi="इलाज / समस्या चुनें">Treatment / Dental Problem</label>
+            <select id="treatmentSelect" class="form-control">
+              <option value="General Dental Checkup">General Dental Checkup</option>
+              <option value="Braces & Clear Aligners">Braces &amp; Clear Aligners</option>
+              <option value="Painless Root Canal (RCT)">Painless Root Canal (RCT)</option>
+              <option value="Dental Implants">Dental Implants</option>
+              <option value="Crowns & Bridges (Zirconia/Ceramic)">Crowns &amp; Bridges (Zirconia/Ceramic)</option>
+              <option value="Oral Ulcers, OSMF & Digital X-Ray">Oral Ulcers, OSMF &amp; Digital X-Ray</option>
+              <option value="Teeth Cleaning & Gum Care">Teeth Cleaning &amp; Gum Care</option>
+              <option value="Painless Tooth & Wisdom Tooth Extraction">Painless Tooth &amp; Wisdom Tooth Extraction</option>
+              <option value="Kids Dental Care">Kids Dental Care</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-whatsapp" style="width: 100%; font-size: 1rem;" data-en="💬 Send Appointment on WhatsApp" data-hi="💬 व्हाट्सएप पर अपॉइंटमेंट भेजें">
+            💬 Send Appointment on WhatsApp
+          </button>
+        </form>
+      </div>
+
+      <div class="location-card" id="location">
+        <h3 data-en="Visit Our Clinic" data-hi="क्लिनिक का पता एवं संपर्क">Visit Our Clinic</h3>
+        <p class="form-sub" data-en="Easy-to-reach central location in Lakhisarai." data-hi="लखीसराय के प्रमुख स्थान पर स्थित।">
+          Easy-to-reach central location in Lakhisarai.
+        </p>
+
+        <div class="loc-block">
+          <strong data-en="🏥 Clinic Address" data-hi="🏥 क्लिनिक का पता">🏥 Clinic Address</strong>
+          <p data-en="Prakhar Pragya Dental Clinic, Mishra Market, Near HDFC Bank, Opposite Soniya Pokhar, Naya Bazar, Bazar Samiti, Lakhisarai, Bihar - 811311" data-hi="प्रखर प्रज्ञा डेंटल क्लिनिक, मिश्रा मार्केट, HDFC बैंक के पास, सोनिया पोखर के सामने, नया बाजार, बाजार समिति, लखीसराय, बिहार - 811311">
+            Prakhar Pragya Dental Clinic, Mishra Market, Near HDFC Bank, Opposite Soniya Pokhar, Naya Bazar, Bazar Samiti, Lakhisarai, Bihar - 811311
+          </p>
+        </div>
+
+        <div class="loc-block">
+          <strong data-en="📞 Appointment &amp; Helpline" data-hi="📞 अपॉइंटमेंट एवं हेल्पलाइन">📞 Appointment &amp; Helpline</strong>
+          <p>+91 7891904778 (Call &amp; WhatsApp Available)</p>
+        </div>
+
+        <div class="loc-block">
+          <strong data-en="🕒 Clinic Timings" data-hi="🕒 क्लिनिक का समय">🕒 Clinic Timings</strong>
+          <p data-en="Morning: 10:00 AM – 2:00 PM | Evening: 4:00 PM – 8:00 PM (Please call/WhatsApp to confirm slot)" data-hi="सुबह: 10:00 AM – 2:00 PM | शाम: 4:00 PM – 8:00 PM (स्लॉट कन्फर्म करने के लिए कॉल/व्हाट्सएप करें)">
+            Morning: 10:00 AM – 2:00 PM | Evening: 4:00 PM – 8:00 PM (Please call/WhatsApp to confirm slot)
+          </p>
+        </div>
+
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="https://maps.google.com/?q=Prakhar+Pragya+Dental+Clinic+Naya+Bazar+Lakhisarai+Bihar+811311" target="_blank" rel="noopener" class="btn btn-primary" style="flex: 1;" data-en="📍 Get Directions" data-hi="📍 गूगल मैप रास्ता">📍 Get Directions</a>
+          <a href="tel:+917891904778" class="btn btn-outline" style="flex: 1;" data-en="📞 Call Now" data-hi="📞 अभी कॉल करें">📞 Call Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <h4>Prakhar Pragya Dental Clinic</h4>
+        <p>Dr. Rahul Kumar (MDS Orthodontics) • Dr. Prerna Soni (MDS Oral Medicine &amp; Radiology)</p>
+        <p style="font-size: 0.82rem; margin-top: 4px;">Mishra Market, Near HDFC Bank, Opposite Soniya Pokhar, Naya Bazar, Bazar Samiti, Lakhisarai, Bihar - 811311</p>
+      </div>
+      <div>
+        <p>© 2026 Prakhar Pragya Dental Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:+917891904778" style="background: var(--primary); color: #fff;">📞 Call Now</a>
+    <a href="#appointment" style="background: var(--whatsapp); color: #fff;">💬 WhatsApp Book</a>
+  </div>
+
+  <script>
+    let currentLang = 'en';
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      const btn = document.getElementById('langBtn');
+      btn.textContent = currentLang === 'en' ? 'हिंदी में देखें' : 'View in English';
+      document.querySelectorAll('[data-en]').forEach(el => {
+        el.innerHTML = el.getAttribute('data-' + currentLang);
+      });
+    }
+
+    function selectDoctor(docName) {
+      document.getElementById('doctorSelect').value = docName;
+      document.getElementById('appointment').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function selectTreatment(treatmentName) {
+      document.getElementById('treatmentSelect').value = treatmentName;
+      document.getElementById('appointment').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function sendWhatsAppBooking(event) {
+      event.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const phone = document.getElementById('patientPhone').value.trim();
+      const doctor = document.getElementById('doctorSelect').value;
+      const date = document.getElementById('visitDate').value || 'Not specified';
+      const treatment = document.getElementById('treatmentSelect').value;
+
+      const message =
+        `Hello Prakhar Pragya Dental Clinic,%0A` +
+        `I would like to book an appointment:%0A%0A` +
+        `*Patient Name:* ${encodeURIComponent(name)}%0A` +
+        `*Mobile:* ${encodeURIComponent(phone)}%0A` +
+        `*Specialist:* ${encodeURIComponent(doctor)}%0A` +
+        `*Treatment:* ${encodeURIComponent(treatment)}%0A` +
+        `*Preferred Date:* ${encodeURIComponent(date)}`;
+
+      window.open(`https://wa.me/917891904778?text=${message}`, '_blank');
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('visitDate');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+        dateInput.value = today;
+      }
+    });
+  </script>
+</body>
+</html>
